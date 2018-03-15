@@ -1,0 +1,9 @@
+Share-Your-Light - wearable LED garment idea
+
+Concept: scrolling messages of support on clothing.
+Got a Circuit Playground Express to experiment with.
+It has 10 built-in NeoPixels and runs CircuitPython.
+
+The CPX shows up as a USB drive. You just drag code.py
+onto it. No Arduino IDE, no uploading. This changes
+everything for classroom use.
