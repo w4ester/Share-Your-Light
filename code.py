@@ -1,19 +1,25 @@
-# CPX NeoPixel ring test - color cycling
+# CPX light sensor test
 import board
 import neopixel
+import analogio
 import time
 
 pixels = neopixel.NeoPixel(board.NEOPIXEL, 10, brightness=0.1, auto_write=False)
-
-colors = [
-    (255, 200, 150),  # warm white
-    (255, 180, 50),   # gold
-    (50, 100, 255),   # blue
-    (50, 255, 100),   # green
-]
+light = analogio.AnalogIn(board.LIGHT)
 
 while True:
-    for color in colors:
-        pixels.fill(color)
-        pixels.show()
-        time.sleep(2)
+    level = light.value
+    print("Light: {}".format(level))
+
+    if level < 500:
+        pixels.brightness = 0.4
+        pixels.fill((255, 200, 150))
+    elif level < 2000:
+        pixels.brightness = 0.2
+        pixels.fill((255, 180, 50))
+    else:
+        pixels.brightness = 0.05
+        pixels.fill((50, 100, 255))
+
+    pixels.show()
+    time.sleep(0.5)
