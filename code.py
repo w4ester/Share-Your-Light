@@ -1,25 +1,31 @@
-# CPX light sensor test
+# CPX light sensor + breathing effect
 import board
 import neopixel
 import analogio
 import time
+import math
 
 pixels = neopixel.NeoPixel(board.NEOPIXEL, 10, brightness=0.1, auto_write=False)
 light = analogio.AnalogIn(board.LIGHT)
 
+WARM_WHITE = (255, 200, 150)
+
+frame = 0
 while True:
+    # Auto brightness
     level = light.value
-    print("Light: {}".format(level))
-
     if level < 500:
-        pixels.brightness = 0.4
-        pixels.fill((255, 200, 150))
-    elif level < 2000:
-        pixels.brightness = 0.2
-        pixels.fill((255, 180, 50))
+        max_bright = 0.4
     else:
-        pixels.brightness = 0.05
-        pixels.fill((50, 100, 255))
+        max_bright = 0.15
 
+    # Breathing effect
+    brightness = (math.sin(frame * 0.05) + 1.0) / 2.0
+    brightness = brightness * max_bright
+
+    r, g, b = WARM_WHITE
+    pixels.fill((int(r * brightness), int(g * brightness), int(b * brightness)))
     pixels.show()
-    time.sleep(0.5)
+
+    frame += 1
+    time.sleep(0.03)
