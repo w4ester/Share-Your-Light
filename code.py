@@ -1,5 +1,5 @@
-# External 8x32 NeoPixel matrix test
-# 256 pixels total, connected on A1
+# Matrix test with zigzag pixel addressing
+# NeoPixel matrices alternate direction each row
 import board
 import neopixel
 import time
@@ -11,16 +11,19 @@ NUM_PIXELS = WIDTH * HEIGHT
 
 matrix = neopixel.NeoPixel(MATRIX_PIN, NUM_PIXELS, brightness=0.1, auto_write=False)
 
-# Simple test: fill one row at a time
-for row in range(HEIGHT):
-    for col in range(WIDTH):
-        idx = row * WIDTH + col
-        matrix[idx] = (255, 200, 150)
-    matrix.show()
-    time.sleep(0.5)
+def pixel_index(x, y):
+    """Convert x,y to pixel index for zigzag layout."""
+    if y % 2 == 0:
+        return y * WIDTH + x
+    else:
+        return y * WIDTH + (WIDTH - 1 - x)
 
-time.sleep(2)
+# Draw a diagonal line to test addressing
 matrix.fill((0, 0, 0))
+for i in range(min(WIDTH, HEIGHT)):
+    idx = pixel_index(i * 4, i)
+    matrix[idx] = (255, 100, 50)
 matrix.show()
 
-print("Matrix test complete - {} pixels".format(NUM_PIXELS))
+time.sleep(5)
+print("Zigzag addressing test complete")
