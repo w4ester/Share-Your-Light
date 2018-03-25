@@ -1,9 +1,17 @@
-Share-Your-Light - wearable LED garment idea
+Share-Your-Light - wearable LED garment
 
-Concept: scrolling messages of support on clothing.
-Got a Circuit Playground Express to experiment with.
-It has 10 built-in NeoPixels and runs CircuitPython.
+Progress:
+- CPX NeoPixel ring works great
+- Light sensor auto-brightness works
+- External 8x32 matrix connected on A1
+- Zigzag pixel addressing figured out
+  (even rows L-to-R, odd rows R-to-L)
 
-The CPX shows up as a USB drive. You just drag code.py
-onto it. No Arduino IDE, no uploading. This changes
-everything for classroom use.
+Next: scrolling text on the matrix
+Need a simple bitmap font - 5x7 should work
+for capital letters at this resolution.
+
+The breathing effect on the CPX ring is surprisingly
+emotional. There's something about a slow pulse of
+warm light that feels alive. Want to keep this for
+the final version.
