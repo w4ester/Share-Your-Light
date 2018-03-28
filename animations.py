@@ -42,3 +42,35 @@ def message_to_columns(message):
         if i < len(message) - 1:
             columns.append(0x00)
     return columns
+
+import math
+
+def pixel_index(x, y, width):
+    if y % 2 == 0:
+        return y * width + x
+    else:
+        return y * width + (width - 1 - x)
+
+def scroll_message(pixels, message, color, frame, width=32, height=8):
+    """Scroll text across the matrix."""
+    columns = message_to_columns(message)
+    total_cols = len(columns)
+    if total_cols == 0:
+        return
+
+    offset = frame % (total_cols + width)
+
+    for x in range(width):
+        col_idx = (x + offset - width) % total_cols
+        if x + offset < width:
+            col_data = 0x00
+        else:
+            col_data = columns[col_idx] if 0 <= col_idx < total_cols else 0x00
+
+        for y in range(min(height, 7)):
+            idx = pixel_index(x, y, width)
+            if idx < len(pixels):
+                if col_data & (1 << y):
+                    pixels[idx] = color
+                else:
+                    pixels[idx] = (0, 0, 0)
