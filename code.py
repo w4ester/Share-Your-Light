@@ -1,8 +1,8 @@
-# Matrix test with zigzag pixel addressing
-# NeoPixel matrices alternate direction each row
+# Scrolling text test on 8x32 matrix
 import board
 import neopixel
 import time
+from animations import scroll_message
 
 MATRIX_PIN = board.A1
 WIDTH = 32
@@ -11,19 +11,9 @@ NUM_PIXELS = WIDTH * HEIGHT
 
 matrix = neopixel.NeoPixel(MATRIX_PIN, NUM_PIXELS, brightness=0.1, auto_write=False)
 
-def pixel_index(x, y):
-    """Convert x,y to pixel index for zigzag layout."""
-    if y % 2 == 0:
-        return y * WIDTH + x
-    else:
-        return y * WIDTH + (WIDTH - 1 - x)
-
-# Draw a diagonal line to test addressing
-matrix.fill((0, 0, 0))
-for i in range(min(WIDTH, HEIGHT)):
-    idx = pixel_index(i * 4, i)
-    matrix[idx] = (255, 100, 50)
-matrix.show()
-
-time.sleep(5)
-print("Zigzag addressing test complete")
+frame = 0
+while True:
+    scroll_message(matrix, "HELLO WORLD", (255, 200, 150), frame, WIDTH, HEIGHT)
+    matrix.show()
+    frame += 1
+    time.sleep(0.08)
