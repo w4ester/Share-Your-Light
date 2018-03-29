@@ -18,4 +18,4 @@ while True:
     scroll_message(matrix, "WE LIFT AS WE CLIMB", WARM_WHITE, frame, WIDTH, HEIGHT)
     matrix.show()
     frame += 1
-    time.sleep(0.08)
+    time.sleep(0.1)
