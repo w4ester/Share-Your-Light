@@ -74,3 +74,31 @@ def scroll_message(pixels, message, color, frame, width=32, height=8):
                     pixels[idx] = color
                 else:
                     pixels[idx] = (0, 0, 0)
+
+import time as _time
+
+def breathing_glow(pixels, color, cycles=3, steps=30):
+    r, g, b = color
+    for cycle in range(cycles):
+        for step in range(steps):
+            brightness = step / float(steps)
+            pixels.fill((int(r * brightness), int(g * brightness), int(b * brightness)))
+            pixels.show()
+            _time.sleep(0.03)
+        for step in range(steps, 0, -1):
+            brightness = step / float(steps)
+            pixels.fill((int(r * brightness), int(g * brightness), int(b * brightness)))
+            pixels.show()
+            _time.sleep(0.03)
+
+def community_pulse(pixels, color, frame, speed=0.05):
+    r, g, b = color
+    phase = frame * speed
+    brightness = (math.sin(phase) + 1.0) / 2.0
+    brightness = 0.3 + (brightness * 0.7)
+    pixels.fill((int(r * brightness), int(g * brightness), int(b * brightness)))
+
+def clear_all(*pixel_strips):
+    for strip in pixel_strips:
+        strip.fill((0, 0, 0))
+        strip.show()
