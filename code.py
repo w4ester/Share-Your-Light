@@ -1,9 +1,9 @@
-# Share-Your-Light - messages + CPX ring status
+# Share-Your-Light - community messages with pulse
 import board
 import neopixel
 import analogio
 import time
-from animations import scroll_message
+from animations import scroll_message, community_pulse, breathing_glow, clear_all
 
 cpx_pixels = neopixel.NeoPixel(board.NEOPIXEL, 10, brightness=0.1, auto_write=False)
 
@@ -25,6 +25,10 @@ MESSAGES = [
 WARM_WHITE = (255, 200, 150)
 SOFT_GOLD = (255, 180, 50)
 
+# Startup breathing animation
+breathing_glow(matrix, WARM_WHITE, cycles=2)
+clear_all(matrix, cpx_pixels)
+
 current_message = 0
 frame = 0
 last_switch = time.monotonic()
@@ -43,9 +47,7 @@ while True:
         last_switch = now
 
     scroll_message(matrix, MESSAGES[current_message], WARM_WHITE, frame, WIDTH, HEIGHT)
-
-    # CPX ring shows a solid warm glow
-    cpx_pixels.fill(SOFT_GOLD)
+    community_pulse(cpx_pixels, SOFT_GOLD, frame)
 
     matrix.show()
     cpx_pixels.show()
