@@ -1,4 +1,4 @@
-# Share-Your-Light - community messages with pulse
+# Share-Your-Light - color-coded community messages
 import board
 import neopixel
 import analogio
@@ -24,8 +24,11 @@ MESSAGES = [
 
 WARM_WHITE = (255, 200, 150)
 SOFT_GOLD = (255, 180, 50)
+COMMUNITY_BLUE = (50, 100, 255)
+HOPE_GREEN = (50, 255, 100)
 
-# Startup breathing animation
+MESSAGE_COLORS = [WARM_WHITE, SOFT_GOLD, COMMUNITY_BLUE, HOPE_GREEN]
+
 breathing_glow(matrix, WARM_WHITE, cycles=2)
 clear_all(matrix, cpx_pixels)
 
@@ -37,6 +40,9 @@ while True:
     if light_sensor.value < 500:
         matrix.brightness = 0.4
         cpx_pixels.brightness = 0.3
+    elif light_sensor.value < 2000:
+        matrix.brightness = 0.2
+        cpx_pixels.brightness = 0.15
     else:
         matrix.brightness = 0.1
         cpx_pixels.brightness = 0.05
@@ -46,8 +52,9 @@ while True:
         current_message = (current_message + 1) % len(MESSAGES)
         last_switch = now
 
-    scroll_message(matrix, MESSAGES[current_message], WARM_WHITE, frame, WIDTH, HEIGHT)
-    community_pulse(cpx_pixels, SOFT_GOLD, frame)
+    color = MESSAGE_COLORS[current_message % len(MESSAGE_COLORS)]
+    scroll_message(matrix, MESSAGES[current_message], color, frame, WIDTH, HEIGHT)
+    community_pulse(cpx_pixels, color, frame)
 
     matrix.show()
     cpx_pixels.show()
