@@ -1,0 +1,11 @@
+Share-Your-Light Build Guide
+=============================
+
+A wearable garment with an LED matrix that scrolls
+messages of community support.
+
+STEP 1: PLAN THE LAYOUT
+- Choose dark shirt (LEDs show better)
+- Mark where matrix goes (upper back or chest)
+- Mark where CPX sits (inside near hem)
+- Mark battery pocket location
