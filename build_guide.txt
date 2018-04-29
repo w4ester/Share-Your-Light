@@ -9,3 +9,20 @@ STEP 1: PLAN THE LAYOUT
 - Mark where matrix goes (upper back or chest)
 - Mark where CPX sits (inside near hem)
 - Mark battery pocket location
+
+STEP 2: INSTALL SNAP FASTENERS
+Instead of sewing CPX directly, use metal snaps
+as electrical connections.
+
+  CPX Pad --[wire]-- Snap (male)
+                       |
+                     CLICK!
+                       |
+                     Snap (female) --[thread]-- Matrix
+
+Snap connections needed:
+  - A1 (data to matrix)
+  - GND (common ground)
+  - VOUT (3.3V to matrix logic)
+  - Battery positive
+  - Battery negative
