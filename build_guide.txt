@@ -26,3 +26,16 @@ Snap connections needed:
   - VOUT (3.3V to matrix logic)
   - Battery positive
   - Battery negative
+
+STEP 3: SEW CONDUCTIVE THREAD TRACES
+Thread runs:
+  Snap (A1)   --> Matrix data-in pad
+  Snap (GND)  --> Matrix GND pad
+  Snap (VOUT) --> Matrix VCC pad
+
+Tips:
+  - STRAIGHT runs (less resistance)
+  - Keep traces 1cm apart (prevent shorts)
+  - Tie TIGHT knots at connections
+  - Seal knots with clear nail polish
+  - Keep total length under 30cm per trace
