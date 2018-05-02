@@ -39,3 +39,17 @@ Tips:
   - Tie TIGHT knots at connections
   - Seal knots with clear nail polish
   - Keep total length under 30cm per trace
+
+STEP 4: ATTACH THE LED MATRIX
+Mount with small stitches + hot glue at edges.
+Solder short conductive thread tails to matrix pads.
+Connect tails to sewn traces with tight knots.
+
+STEP 5: POT THE MATRIX (Waterproofing)
+Materials: Clear Silicone Sealant (Permatex)
+1. Flip matrix (LEDs face down on wax paper)
+2. Apply thin even layer of silicone on BACK
+3. Let cure 24 FULL hours
+4. Test by gently flexing
+
+Do NOT pot the front (LED side).
