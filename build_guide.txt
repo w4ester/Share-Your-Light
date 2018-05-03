@@ -53,3 +53,16 @@ Materials: Clear Silicone Sealant (Permatex)
 4. Test by gently flexing
 
 Do NOT pot the front (LED side).
+
+STEP 6: BATTERY POCKET
+Sew small pocket near CPX location.
+3xAAA holder fits inside.
+JST connector plugs into CPX.
+Velcro flap closure.
+
+STEP 7: FINAL ASSEMBLY
+1. Snap CPX onto fabric snaps
+2. Plug in battery JST
+3. Should mount as SHARELIGHT drive
+4. Verify code.py is on drive
+5. Verify scrolling message works
