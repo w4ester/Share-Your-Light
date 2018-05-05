@@ -66,3 +66,15 @@ STEP 7: FINAL ASSEMBLY
 3. Should mount as SHARELIGHT drive
 4. Verify code.py is on drive
 5. Verify scrolling message works
+
+WASHING INSTRUCTIONS
+1. UNSNAP the CPX brain module
+2. UNPLUG the battery pack
+3. Remove brain + battery from garment
+4. Turn garment inside-out
+5. DELICATE / hand-wash cycle
+6. COLD water only
+7. HANG DRY only - NO tumble dryer
+
+NEVER tumble dry. Heat destroys conductive thread.
+NEVER bleach. It corrodes the thread.
