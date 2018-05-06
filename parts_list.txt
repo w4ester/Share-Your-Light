@@ -1,0 +1,16 @@
+Share-Your-Light Parts List
+============================
+
+ELECTRONICS
+  1x   Adafruit Circuit Playground Express    $24.95
+  1x   Flexible 8x32 NeoPixel Matrix          $34.95
+  1x   3xAAA Battery Holder with JST           $2.95
+
+WEARABLE CONNECTORS
+  5x   Metal Snap Fasteners (10mm)             $0.50 ea   $2.50
+  1x   Stainless Steel Conductive Thread       $7.95
+  1x   Regular sewing thread                   from kit
+
+WATERPROOFING
+  1x   Clear Silicone Sealant (Permatex)       $5.95
+  1x   Clear nail polish                       $2.00
