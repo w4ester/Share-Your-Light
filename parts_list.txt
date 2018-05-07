@@ -14,3 +14,13 @@ WEARABLE CONNECTORS
 WATERPROOFING
   1x   Clear Silicone Sealant (Permatex)       $5.95
   1x   Clear nail polish                       $2.00
+
+GARMENT
+  1x   Dark-colored shirt or jacket            $3.00
+
+COST SUMMARY
+  Electronics:                   ~$63
+  Wearable connectors:           ~$11
+  Waterproofing:                 ~$8
+  Garment:                       ~$3
+  Total per garment:             ~$85
