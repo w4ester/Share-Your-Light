@@ -24,3 +24,17 @@ COST SUMMARY
   Waterproofing:                 ~$8
   Garment:                       ~$3
   Total per garment:             ~$85
+
+TOOLS NEEDED
+  Sewing needles (sharp point for conductive thread)
+  Scissors
+  Soldering iron + solder (for snap connections)
+  Hot glue gun (for matrix mounting)
+  Wax paper (for potting surface)
+  Multimeter (for testing traces)
+
+ORDERING NOTES
+  Adafruit ships fast but matrices go in and out
+  of stock. Order 2-3 weeks ahead for classroom sets.
+  The conductive thread from Adafruit (#640) is the
+  most reliable.
