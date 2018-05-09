@@ -38,3 +38,10 @@ ORDERING NOTES
   of stock. Order 2-3 weeks ahead for classroom sets.
   The conductive thread from Adafruit (#640) is the
   most reliable.
+
+CLASSROOM SET (10 students)
+  10x CPX:                       $249.50
+  10x Matrix:                    $349.50
+  Shared thread + silicone:      ~$30
+  Shirts (thrift store):         ~$30
+  Total:                         ~$660
