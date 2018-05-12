@@ -91,6 +91,12 @@ def breathing_glow(pixels, color, cycles=3, steps=30):
             pixels.show()
             _time.sleep(0.03)
 
+def color_wave(pixels, base_color, frame, speed=0.1):
+    r, g, b = base_color
+    for i in range(len(pixels)):
+        phase = (i + frame) * speed
+        brightness = (math.sin(phase) + 1.0) / 2.0
+        pixels[i] = (int(r * brightness), int(g * brightness), int(b * brightness))
 def community_pulse(pixels, color, frame, speed=0.05):
     r, g, b = color
     phase = frame * speed
