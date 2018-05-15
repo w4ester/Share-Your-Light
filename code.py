@@ -13,7 +13,10 @@ import board
 import neopixel
 import analogio
 import time
-from animations import scroll_message, community_pulse, breathing_glow, clear_all
+from animations import (
+    scroll_message, color_wave, breathing_glow,
+    community_pulse, clear_all
+)
 
 cpx_pixels = neopixel.NeoPixel(board.NEOPIXEL, 10, brightness=0.1, auto_write=False)
 
