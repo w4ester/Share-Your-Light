@@ -1,17 +1,24 @@
-Share-Your-Light - wearable LED garment
+First garment test - May 2018
 
-Progress:
-- CPX NeoPixel ring works great
-- Light sensor auto-brightness works
-- External 8x32 matrix connected on A1
-- Zigzag pixel addressing figured out
-  (even rows L-to-R, odd rows R-to-L)
+Sewed the first prototype into a dark navy t-shirt.
 
-Next: scrolling text on the matrix
-Need a simple bitmap font - 5x7 should work
-for capital letters at this resolution.
+What worked:
+- Snap fasteners disconnect cleanly
+- Scrolling text is readable from ~10 feet
+- Light sensor brightness adjustment is noticeable
+- CPX ring pulse gives a nice ambient glow inside shirt
 
-The breathing effect on the CPX ring is surprisingly
-emotional. There's something about a slow pulse of
-warm light that feels alive. Want to keep this for
-the final version.
+What didn't:
+- Conductive thread run to A1 was too long (40cm),
+  matrix was glitching. Shortened to 25cm and it works.
+- Matrix hot glue came loose at one corner after flexing
+  Need more attachment stitches through mounting holes.
+- First silicone potting was too thick. Cracked when bent.
+  Second attempt: thinner layer, cured better.
+
+Washing test:
+- Gentle cycle, cold water: everything survived!
+- Hang dried overnight
+- Reconnected electronics, worked first try
+- Thread resistance increased slightly (measured ~8 ohm
+  before wash, ~12 ohm after). Still within tolerance.
