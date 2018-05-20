@@ -1,0 +1,19 @@
+# Share-Your-Light
+
+A wearable tech garment that scrolls messages of community support on a flexible LED matrix.
+
+## What It Does
+
+An 8x32 NeoPixel matrix sewn into a dark shirt scrolls messages like "WE LIFT AS WE CLIMB." Auto-adjusts brightness based on ambient light.
+
+## Hardware
+
+- Adafruit Circuit Playground Express (CPX)
+- 8x32 Flexible NeoPixel Matrix
+- Stainless steel conductive thread
+- Metal snap fasteners
+- 3xAAA battery pack
+
+## Software
+
+CircuitPython 3.x. Just drag code.py onto the SHARELIGHT drive.
