@@ -17,3 +17,13 @@ An 8x32 NeoPixel matrix sewn into a dark shirt scrolls messages like "WE LIFT AS
 ## Software
 
 CircuitPython 3.x. Just drag code.py onto the SHARELIGHT drive.
+
+## Key Design: The Laundry Day Protocol
+
+Uses modular snap disconnects so the brain and battery pop off for washing:
+
+1. **Snap Fasteners** connect CPX to conductive thread traces
+2. **Silicone Potting** waterproofs LED matrix solder joints
+3. **Conductive Thread** replaces wires
+
+Washing: Cold water, delicate cycle, hang dry.
