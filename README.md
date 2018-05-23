@@ -27,3 +27,7 @@ Uses modular snap disconnects so the brain and battery pop off for washing:
 3. **Conductive Thread** replaces wires
 
 Washing: Cold water, delicate cycle, hang dry.
+
+## Why Wearable
+
+The tech is secondary to the message. The point isn't "look at this cool LED thing" - it's "you matter, and someone took the time to build something that says so."
