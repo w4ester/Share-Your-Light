@@ -31,3 +31,13 @@ Washing: Cold water, delicate cycle, hang dry.
 ## Why Wearable
 
 The tech is secondary to the message. The point isn't "look at this cool LED thing" - it's "you matter, and someone took the time to build something that says so."
+
+## The Messages
+
+Default messages:
+- "WE LIFT AS WE CLIMB"
+- "YOU ARE NOT ALONE"
+- "LIGHT THE WAY FORWARD"
+- "STRONGER TOGETHER"
+
+Students customize their own in code.py.
