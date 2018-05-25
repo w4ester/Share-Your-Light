@@ -41,3 +41,10 @@ Default messages:
 - "STRONGER TOGETHER"
 
 Students customize their own in code.py.
+
+## How It Connects
+
+This project tied the 2018 work together:
+- **PowerStep** (energy): Could theoretically power the LEDs from walking
+- **Smart Pillbox** (health): Same "remind and support" philosophy
+- **Share-Your-Light** (community): Same Python language turning cold tech into warm support
