@@ -78,7 +78,7 @@ def run():
         auto_brightness()
 
         now = time.monotonic()
-        if now - last_switch > 15:
+        if now - last_switch > 20:
             next_message()
             last_switch = now
 
