@@ -78,3 +78,16 @@ WASHING INSTRUCTIONS
 
 NEVER tumble dry. Heat destroys conductive thread.
 NEVER bleach. It corrodes the thread.
+
+CLASSROOM TIPS
+--------------
+- Have students practice snap soldering on scrap
+  fabric before working on their real garment
+- Test each conductive thread trace with a multimeter
+  before connecting the matrix
+- The potting step needs to be done a day ahead
+  (24-hour cure time)
+- Students can personalize their messages in code.py
+  (just edit the MESSAGES list)
+- Dark t-shirts from a thrift store work great
+  and keep costs down
