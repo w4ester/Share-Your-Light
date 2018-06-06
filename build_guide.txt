@@ -2,85 +2,201 @@ Share-Your-Light Build Guide
 =============================
 
 A wearable garment with an LED matrix that scrolls
-messages of community support.
+messages of community support. Designed for laundry
+day survival.
+
+Total build time: ~3 hours (first garment)
+                  ~1.5 hours once practiced
+
+
+OVERVIEW
+--------
+
+The key design principle: EVERYTHING DISCONNECTS.
+
+The CPX (brain) and battery snap off for washing.
+The LED matrix is potted in silicone for water
+resistance. The conductive thread stays in the
+fabric permanently but survives gentle wash cycles.
+
 
 STEP 1: PLAN THE LAYOUT
-- Choose dark shirt (LEDs show better)
-- Mark where matrix goes (upper back or chest)
-- Mark where CPX sits (inside near hem)
-- Mark battery pocket location
+------------------------
+
+Choose a dark-colored shirt or jacket (LEDs show
+better against dark fabric).
+
+Mark where the matrix will go:
+  - Across the upper back works great (visible, flat)
+  - Across the chest is more personal
+  - Down one sleeve is dramatic but harder to wire
+
+Mark where the CPX will sit:
+  - Inside the shirt near the hem
+  - Close to the matrix to minimize thread length
+  - Accessible for snap disconnect
+
+Mark the battery pocket:
+  - Near the CPX
+  - 3xAAA holder fits in a small sewn pocket
+
 
 STEP 2: INSTALL SNAP FASTENERS
-Instead of sewing CPX directly, use metal snaps
-as electrical connections.
+-------------------------------
 
-  CPX Pad --[wire]-- Snap (male)
-                       |
-                     CLICK!
-                       |
-                     Snap (female) --[thread]-- Matrix
+This is the "Laundry Day" innovation. Instead of
+sewing the CPX directly to fabric, you use metal
+snap fasteners as electrical connections.
+
+For each connection (A1, GND, VOUT, VIN):
+
+  1. Sew one half of the snap to the fabric using
+     regular thread (the "fabric side")
+  2. Run conductive thread from this snap to where
+     it needs to go (matrix, power, etc.)
+  3. Solder the other half of the snap to the CPX
+     pad using a small wire bridge
+
+     CPX Pad --[short wire]-- Snap (male)
+                                |
+                              CLICK!
+                                |
+                              Snap (female) --[conductive thread]-- Matrix
+
+When it's wash day: UNSNAP. Brain and battery come
+off. Only thread and potted LEDs stay in the shirt.
 
 Snap connections needed:
   - A1 (data to matrix)
   - GND (common ground)
-  - VOUT (3.3V to matrix logic)
+  - VOUT (3.3V from CPX to matrix logic)
   - Battery positive
   - Battery negative
 
+
 STEP 3: SEW CONDUCTIVE THREAD TRACES
+--------------------------------------
+
+Conductive thread replaces wires. It's sewn into
+the fabric like regular thread but carries current.
+
+Tips from experience:
+  - Use STRAIGHT runs where possible (less resistance)
+  - Keep traces at least 1cm apart (prevent shorts)
+  - Use regular thread to cross over conductive traces
+  - Tie TIGHT knots at connection points
+  - Seal knots with a drop of clear nail polish
+  - Double-stitch high-stress areas (armpit, shoulder)
+
 Thread runs:
   Snap (A1)   --> Matrix data-in pad
   Snap (GND)  --> Matrix GND pad
   Snap (VOUT) --> Matrix VCC pad
 
-Tips:
-  - STRAIGHT runs (less resistance)
-  - Keep traces 1cm apart (prevent shorts)
-  - Tie TIGHT knots at connections
-  - Seal knots with clear nail polish
-  - Keep total length under 30cm per trace
+Keep total thread length under 30cm per trace.
+Longer runs have too much resistance and the signal
+degrades (NeoPixels get glitchy beyond ~50cm of
+conductive thread).
+
 
 STEP 4: ATTACH THE LED MATRIX
-Mount with small stitches + hot glue at edges.
-Solder short conductive thread tails to matrix pads.
-Connect tails to sewn traces with tight knots.
+-------------------------------
+
+The 8x32 flexible NeoPixel matrix mounts to the
+fabric with a combination of:
+  - Small stitches through the matrix's mounting holes
+  - Hot glue along the edges for extra hold
+
+Position the matrix so the data-in pad is closest
+to where the CPX snap will be.
+
+Solder short tails (2-3cm) of conductive thread
+directly to the matrix pads (DIN, VCC, GND).
+These tails connect to the fabric-sewn traces.
+
+Connect thread tails to the sewn traces:
+  - Wrap tightly around the trace thread
+  - Tie a secure knot
+  - Seal with nail polish
+
 
 STEP 5: POT THE MATRIX (Waterproofing)
-Materials: Clear Silicone Sealant (Permatex)
-1. Flip matrix (LEDs face down on wax paper)
-2. Apply thin even layer of silicone on BACK
-3. Let cure 24 FULL hours
-4. Test by gently flexing
+----------------------------------------
 
-Do NOT pot the front (LED side).
+This is what makes the garment washable.
+
+Materials: Clear Silicone Sealant (Permatex or
+equivalent RTV silicone).
+
+Process:
+  1. Flip the matrix over (LEDs face down on a
+     flat surface covered in wax paper)
+  2. Apply a thin, even layer of silicone over
+     the BACK of the matrix (cover all solder
+     joints and exposed traces)
+  3. Don't glob it on - thin and even is key
+  4. Let cure for 24 FULL hours before handling
+  5. Test by gently flexing - should feel like
+     a rubbery skin over the electronics
+
+The silicone creates a flexible waterproof barrier
+that survives the mechanical stress of a washing
+machine on delicate cycle.
+
+DO NOT pot the front (LED side). The silicone
+would diffuse the light too much.
+
 
 STEP 6: BATTERY POCKET
-Sew small pocket near CPX location.
-3xAAA holder fits inside.
-JST connector plugs into CPX.
-Velcro flap closure.
+------------------------
+
+Sew a small fabric pocket near the CPX location:
+  - 3xAAA battery holder fits inside
+  - JST connector plugs into CPX
+  - Pocket has a velcro flap closure
+
+The battery disconnects with the CPX during washing.
+
 
 STEP 7: FINAL ASSEMBLY
-1. Snap CPX onto fabric snaps
-2. Plug in battery JST
-3. Should mount as SHARELIGHT drive
-4. Verify code.py is on drive
-5. Verify scrolling message works
+------------------------
+
+1. Snap the CPX onto its fabric snaps
+2. Plug in the battery JST
+3. The CPX should mount as SHARELIGHT drive
+4. Verify code.py is on the drive
+5. Matrix should light up with startup animation
+6. Verify scrolling message is readable
+
+Check all connections:
+  - Tug gently on each snap (should hold firm)
+  - Flex the potted matrix (no cracking sounds)
+  - Walk around - nothing should pull or snag
+
 
 WASHING INSTRUCTIONS
+---------------------
+
 1. UNSNAP the CPX brain module
 2. UNPLUG the battery pack
-3. Remove brain + battery from garment
+3. Remove brain + battery from the garment
 4. Turn garment inside-out
-5. DELICATE / hand-wash cycle
+5. Wash on DELICATE / hand-wash cycle
 6. COLD water only
 7. HANG DRY only - NO tumble dryer
+8. Let fully dry before reconnecting electronics
 
-NEVER tumble dry. Heat destroys conductive thread.
-NEVER bleach. It corrodes the thread.
+NEVER put in a dryer. Heat destroys conductive
+thread - it becomes brittle and snaps like old hair.
+
+NEVER use bleach. It corrodes the thread.
+
+NEVER wring or twist aggressively near the matrix.
+
 
 CLASSROOM TIPS
 --------------
+
 - Have students practice snap soldering on scrap
   fabric before working on their real garment
 - Test each conductive thread trace with a multimeter
