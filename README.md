@@ -48,3 +48,13 @@ This project tied the 2018 work together:
 - **PowerStep** (energy): Could theoretically power the LEDs from walking
 - **Smart Pillbox** (health): Same "remind and support" philosophy
 - **Share-Your-Light** (community): Same Python language turning cold tech into warm support
+
+## Lessons Learned
+
+1. Conductive thread is amazing but fragile - keep runs short
+2. Snap fasteners are the key to real wearable design
+3. Silicone potting actually works for gentle wash cycles
+4. Students care more about the message than the tech
+5. CircuitPython's drag-and-drop model removes the biggest barrier to entry
+6. Dark fabric makes all the difference for LED visibility
+7. 3xAAA batteries last about 4 hours at default brightness
