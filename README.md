@@ -16,6 +16,11 @@ An 8x32 NeoPixel matrix sewn into a dark shirt scrolls messages like "WE LIFT AS
 
 ## Software
 
+```
+code.py          Main program - message cycling and auto-brightness
+animations.py    LED animation helpers (scrolling text, breathing, pulse)
+boot.py          Renames the USB drive to SHARELIGHT
+```
 CircuitPython 3.x. Just drag code.py onto the SHARELIGHT drive.
 
 ## Key Design: The Laundry Day Protocol
