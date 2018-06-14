@@ -3,27 +3,46 @@ Share-Your-Light Parts List
 
 ELECTRONICS
   1x   Adafruit Circuit Playground Express    $24.95
+       Built-in: 10 NeoPixels, accelerometer,
+       microphone, light sensor, buttons, speaker
+       CircuitPython ready - shows up as USB drive
+
   1x   Flexible 8x32 NeoPixel Matrix          $34.95
+       256 RGB LEDs, WS2812B compatible
+       Adafruit #2294 or similar flexible PCB
+       Bends without breaking (to a point)
+
   1x   3xAAA Battery Holder with JST           $2.95
+       JST-PH connector fits CPX directly
+       ~4.5V from 3 alkaline AAAs
 
 WEARABLE CONNECTORS
   5x   Metal Snap Fasteners (10mm)             $0.50 ea   $2.50
+       Standard sewing snaps, must be conductive
+       (brass or nickel-plated, not plastic)
+
   1x   Stainless Steel Conductive Thread       $7.95
-  1x   Regular sewing thread                   from kit
+       ~30 feet spool
+       2-ply for data lines, 4-ply for power
+
+  1x   Regular sewing thread                   $0.00       from kit
+       For structural stitches and crossovers
 
 WATERPROOFING
   1x   Clear Silicone Sealant (Permatex)       $5.95
+       RTV silicone, stays flexible after curing
+       One tube does 5-10 garments
+
   1x   Clear nail polish                       $2.00
+       For sealing conductive thread knots
 
 GARMENT
   1x   Dark-colored shirt or jacket            $3.00
+       Thrift store find works great
+       Dark fabric makes LEDs pop
 
-COST SUMMARY
-  Electronics:                   ~$63
-  Wearable connectors:           ~$11
-  Waterproofing:                 ~$8
-  Garment:                       ~$3
-  Total per garment:             ~$85
+  --   Velcro strip (small piece)              $0.00       from kit
+       For battery pocket closure
 
 TOOLS NEEDED
   Sewing needles (sharp point for conductive thread)
@@ -33,11 +52,12 @@ TOOLS NEEDED
   Wax paper (for potting surface)
   Multimeter (for testing traces)
 
-ORDERING NOTES
-  Adafruit ships fast but matrices go in and out
-  of stock. Order 2-3 weeks ahead for classroom sets.
-  The conductive thread from Adafruit (#640) is the
-  most reliable.
+COST SUMMARY
+  Electronics:                   ~$63
+  Wearable connectors:           ~$11
+  Waterproofing:                 ~$8
+  Garment:                       ~$3
+  Total per garment:             ~$85
 
 CLASSROOM SET (10 students)
   10x CPX:                       $249.50
@@ -45,3 +65,10 @@ CLASSROOM SET (10 students)
   Shared thread + silicone:      ~$30
   Shirts (thrift store):         ~$30
   Total:                         ~$660
+
+ORDERING NOTES
+  Adafruit ships fast but matrices go in and out
+  of stock. Order 2-3 weeks ahead for classroom sets.
+  The conductive thread from Adafruit (#640) is the
+  most reliable - cheaper thread from Amazon tends
+  to fray and break.
