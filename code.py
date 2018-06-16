@@ -137,7 +137,7 @@ def run():
         cpx_pixels.show()
 
         frame += 1
-        time.sleep(0.06)
+        time.sleep(0.08)
 
 
 # Go
