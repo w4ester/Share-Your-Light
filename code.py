@@ -77,7 +77,7 @@ def auto_brightness():
     """
     light = read_light()
     if light < DARK_THRESHOLD:
-        matrix.brightness = 0.4
+        matrix.brightness = 0.5
         cpx_pixels.brightness = 0.3
     elif light < BRIGHT_THRESHOLD:
         matrix.brightness = 0.2
