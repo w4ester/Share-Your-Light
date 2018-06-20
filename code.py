@@ -108,7 +108,7 @@ def run():
 
     # Startup animation
     show_status_ring(SOFT_GOLD)
-    breathing_glow(matrix, WARM_WHITE, cycles=3)
+    breathing_glow(matrix, WARM_WHITE, cycles=2)
     clear_all(matrix, cpx_pixels)
 
     frame = 0
