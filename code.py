@@ -131,7 +131,7 @@ def run():
         scroll_message(matrix, msg, color, frame, MATRIX_WIDTH, MATRIX_HEIGHT)
 
         # CPX ring shows a gentle pulse matching the message color
-        community_pulse(cpx_pixels, color, frame)
+        community_pulse(cpx_pixels, color, frame, speed=0.04)
 
         matrix.show()
         cpx_pixels.show()
