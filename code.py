@@ -105,6 +105,7 @@ def run():
 
     print("Share-Your-Light active")
     print("Messages loaded: {}".format(len(MESSAGES)))
+    print("Messages loaded: {}".format(len(MESSAGES)))
 
     # Startup animation
     show_status_ring(SOFT_GOLD)
