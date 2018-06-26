@@ -112,7 +112,7 @@ def run():
     breathing_glow(matrix, WARM_WHITE, cycles=2)
     clear_all(matrix, cpx_pixels)
 
-    frame = 0
+    MESSAGE_INTERVAL = 15    frame = 0
     last_message_time = time.monotonic()
     MESSAGE_INTERVAL = 15  # seconds between message changes
 
