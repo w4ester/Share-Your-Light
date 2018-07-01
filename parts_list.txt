@@ -26,6 +26,7 @@ WEARABLE CONNECTORS
        2-ply for data lines, 4-ply for power
 
   1x   Regular sewing thread                   $0.00       from kit
+       For battery pocket closure
        For structural stitches and crossovers
 
 WATERPROOFING
@@ -42,6 +43,7 @@ GARMENT
        Dark fabric makes LEDs pop
 
   --   Velcro strip (small piece)              $0.00       from kit
+       For battery pocket closure
        For battery pocket closure
 
 TOOLS NEEDED
