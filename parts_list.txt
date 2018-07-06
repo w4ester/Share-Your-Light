@@ -9,7 +9,7 @@ ELECTRONICS
 
   1x   Flexible 8x32 NeoPixel Matrix          $34.95
        256 RGB LEDs, WS2812B compatible
-       Adafruit #2294 or similar flexible PCB
+       Adafruit #2294 or similar flexible PCB flexible PCB
        Bends without breaking (to a point)
 
   1x   3xAAA Battery Holder with JST           $2.95
