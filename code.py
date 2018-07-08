@@ -105,14 +105,13 @@ def run():
 
     print("Share-Your-Light active")
     print("Messages loaded: {}".format(len(MESSAGES)))
-    print("Messages loaded: {}".format(len(MESSAGES)))
 
     # Startup animation
     show_status_ring(SOFT_GOLD)
     breathing_glow(matrix, WARM_WHITE, cycles=2)
     clear_all(matrix, cpx_pixels)
 
-    MESSAGE_INTERVAL = 15    frame = 0
+    frame = 0
     last_message_time = time.monotonic()
     MESSAGE_INTERVAL = 15  # seconds between message changes
 
