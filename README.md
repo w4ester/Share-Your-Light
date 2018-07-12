@@ -73,3 +73,4 @@ This project tied the 2018 work together:
 5. CircuitPython's drag-and-drop model removes the biggest barrier to entry
 6. Dark fabric makes all the difference for LED visibility
 7. 3xAAA batteries last about 4 hours at default brightness
+
