@@ -9,7 +9,7 @@ ELECTRONICS
 
   1x   Flexible 8x32 NeoPixel Matrix          $34.95
        256 RGB LEDs, WS2812B compatible
-       Adafruit #2294 or similar flexible PCB flexible PCB
+       Adafruit #2294 or similar flexible PCB
        Bends without breaking (to a point)
 
   1x   3xAAA Battery Holder with JST           $2.95
@@ -22,12 +22,10 @@ WEARABLE CONNECTORS
        (brass or nickel-plated, not plastic)
 
   1x   Stainless Steel Conductive Thread       $7.95
-       2-ply for data lines, 4-ply for power
        ~30 feet spool
        2-ply for data lines, 4-ply for power
 
   1x   Regular sewing thread                   $0.00       from kit
-       For battery pocket closure
        For structural stitches and crossovers
 
 WATERPROOFING
@@ -44,7 +42,6 @@ GARMENT
        Dark fabric makes LEDs pop
 
   --   Velcro strip (small piece)              $0.00       from kit
-       For battery pocket closure
        For battery pocket closure
 
 TOOLS NEEDED
